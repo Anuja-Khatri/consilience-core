@@ -35,3 +35,17 @@ Published by `scripts/publish_live.py` from `live/MANIFEST.json`. Nanopublicatio
 | record:17-disagreement-iit_t003--gnwt_c025 | `https://w3id.org/np/RAXicJOK4YUyrtYmXa6X-iFrkm5MTL32Ysnt9d-56H4zw` | [RAXicJOK4YUyrt…](https://registry.knowledgepixels.com/np/RAXicJOK4YUyrtYmXa6X-iFrkm5MTL32Ysnt9d-56H4zw) |
 | record:18-disagreement-iit_t003--gnwt_n013 | `https://w3id.org/np/RA6XI7pO7i7tyVrkZCntvrjKEBSUZw0fovWmOblLWKJfI` | [RA6XI7pO7i7tyV…](https://registry.knowledgepixels.com/np/RA6XI7pO7i7tyVrkZCntvrjKEBSUZw0fovWmOblLWKJfI) |
 | record:19-disagreement-iit_c025--gnwt_c008 | `https://w3id.org/np/RAXkMbooHSB02bJmVmHMEDv6cMQhPDd-MBO2g-w_WTQWA` | [RAXkMbooHSB02b…](https://registry.knowledgepixels.com/np/RAXkMbooHSB02bJmVmHMEDv6cMQhPDd-MBO2g-w_WTQWA) |
+
+
+## 2 Dec 2026: templates governed by the Consilience Space
+
+At Tobias Kuhn's request, each of the six assertion templates has a new version that adds only `dct:isVersionOf` and `gen:governedBy <https://w3id.org/spaces/consilience>`. Each version supersedes the original, is signed by the engine and keeps Anu as creator. Any admin or member of the Space can now publish later versions. Existing records and the Space's "add" buttons follow the new versions. The provenance template (`receipt_provenance`) is unchanged. `templates.json` now points new records at the new versions. The signed files are in `trig/templates-governed/`.
+
+| template | old | new |
+|---|---|---|
+| graded_correspondence | https://w3id.org/np/RAB5yq6zMD127_oapC0cGKGoS5Ey5UaNVf94DRwWW83P4 | https://w3id.org/np/RA9I5M5UlahSxPmTSizsZE1RU_yvsKlJkZfvZ0SfyaSkw |
+| comparison_refusal | https://w3id.org/np/RAlb0AYfTHDZRuPbIoidrefXQOkzkv7INTEeJwOYoQFRY | https://w3id.org/np/RAX0VV4CGl-F4xdMEAtxWIFivzLjmHOMQ3WhBq7xJy7W0 |
+| disagreement | https://w3id.org/np/RAvlFcbPa5pxTNcz8r_uYIDAXRuieEgMgSnPlzBHibUjY | https://w3id.org/np/RA1cmGeZBB3WEpnLWdxKoUiSnKF2Yk6TROtHo1MQ4CK4c |
+| data_quality_finding | https://w3id.org/np/RALu1b-aXtNNYykZ7Qrz04kx_NMVIapIfzvpFVrXRhbaM | https://w3id.org/np/RAgGwE2e0I858cAOhsYCWZmtV_jWKpGe0EqslINzhQaNw |
+| claim_card | https://w3id.org/np/RA2bWtxQfydQAEUp-qimU19xrw3XlXRmkgsvC7jTdh4LU | https://w3id.org/np/RA046FTfhsbV1WR-ySQqpZeVNGbbP5M_KkX6puCRZYeoc |
+| theory_claim_card | https://w3id.org/np/RAmOdphN9C0EvbBzcUBHfii2z-EYmcPsTwP2mLr9SsOLk | https://w3id.org/np/RAamW00N3n0YhP1IsvRTHVqFQ0QLihTjuqvLNLgbhiA8Q |
