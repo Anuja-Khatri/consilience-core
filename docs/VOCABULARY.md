@@ -1,9 +1,9 @@
 # Vocabulary
 
-Since v2 (18 Nov 2026), every axis, condition, unit, technique, theory, dimension, position
-and observable in a Consilience nanopublication is an **IRI**, not a string, so the same
-condition or axis can be queried across records. Strings remain only where the value is
-text: identifiers, source sentences, claim statements, page locators, rule ids and reasons.
+Since v2 (18 Nov 2026), every axis, condition, unit and technique in a Consilience
+nanopublication is an **IRI**, not a string, so the same condition or axis can be queried
+across records. Strings remain only where the value is text: identifiers, source sentences,
+claim statements, page locators, rule ids and reasons.
 
 The closed table from the source records' strings to IRIs is
 [`src/consilience/export/mapping.py`](../src/consilience/export/mapping.py). A string with
@@ -98,21 +98,14 @@ Claim kinds (`cv:PerformanceValue`, `cv:StabilityValue`), bounds (`cv:ExactValue
 `cv:ApproximateValue`, `cv:LowerBound`, `cv:UpperBound`) and measurability
 (`cv:MeasurableNow`) are minted individuals.
 
-### Theories, dimensions, positions, observables (the cross-theory demo)
+### Cross-theory vocabulary (theories, dimensions, positions, observables)
 
-| Demo string | IRI | Why |
-|---|---|---|
-| `IIT` | `wd:Q6042884` (integrated information theory) | the Wikidata item names it exactly |
-| `GNWT` | `cv:GlobalNeuronalWorkspaceTheory`, `skos:closeMatch wd:Q5252204` (Dehaene–Changeux model), `skos:broadMatch wd:Q5570791` (Global Workspace Theory) | no item is exactly GNWT |
-| `locus`, `temporal_profile`, `connectivity` | `cv:Locus`, `cv:TemporalProfile`, `cv:Connectivity` (`cv:CommitmentDimension`) | dimensions of commitment, not quantities |
-| eleven positions, e.g. `posterior_hot_zone`, `prefrontal_parietal_cortical_network` | `cv:PosteriorHotZone`, `cv:PrefrontalParietalCorticalNetwork`, … (`cv:TheoryPosition`) | positions of theories have no external vocabulary; the prefrontal-parietal position has `skos:relatedMatch obo:UBERON_0000451` (prefrontal cortex), `obo:UBERON_0001872` (parietal lobe) |
-| `regional_decoding` | `cv:RegionalDecoding`, `skos:broadMatch wd:Q7002049` (neural decoding) | |
-| `connectivity_metrics` | `cv:ConnectivityMetrics`, `skos:broadMatch wd:Q66812725` (brain connectivity), `skos:relatedMatch wd:Q56711521` (functional connectivity) | |
-| `ignition_signature`, `temporal_generalization` | `cv:IgnitionSignature`, `cv:TemporalGeneralization` | no clean external term |
-| polarity `asserts` | `cv:Asserts` | |
-
-These are **observables** (`cv:observable`). The demo names no instrument, so the theory
-disagreements record none (`cv:instrument` is empty), and say so in the testability reason.
+The vocabulary choices for the cross-theory records — how theories, their dimensions of
+commitment, the positions they take and the observables that bear on them are named and
+mapped to external vocabularies — are **withheld** from this public repository. See
+[`METHOD_ACCESS.md`](../METHOD_ACCESS.md). The published cross-theory nanopublication records
+remain available (they are already on the nanopublication network); only the explanation of
+how the vocabulary was chosen is held back.
 
 ## Terms defined here (`cv`)
 
@@ -128,18 +121,15 @@ checks they agree. The terms are served at that address: https://theconsilience.
 is a readable page with one anchor per term (for example `#claimA`), and the Turtle file is at
 https://theconsilience.io/ns/cv.ttl.
 
-- **Record classes**: `cv:Claim`, with `cv:MeasuredClaim` and `cv:TheoryClaim`;
-  `cv:ComparisonRefusal`, `cv:Disagreement`, `cv:GradedCorrespondence`,
-  `cv:DataQualityFinding`.
+- **Record classes**: `cv:Claim`, with `cv:MeasuredClaim`; `cv:ComparisonRefusal`,
+  `cv:DataQualityFinding`. (The cross-theory record classes are withheld; see
+  [`METHOD_ACCESS.md`](../METHOD_ACCESS.md).)
 - **Refusals**: `cv:hasUnstatedCondition` (a node: `cv:condition`, `cv:unstatedIn` the
   claim IRI that lacks it, `cv:rule`; if both claims lack it, one node each),
   `cv:hasConditionMismatch` (a node: `cv:condition`, `cv:rule`, `cv:valueInClaimA`,
   `cv:valueInClaimB`, `qudt:unit`), `cv:axisOfClaimA`, `cv:axisOfClaimB` (different
   axes), `cv:hasDefect` (`cv:defectType`, `cv:defectTarget`) for other defects; outcomes
   `cv:NotComparable`, `cv:AxisMismatch`.
-- **Disagreements**: `cv:dimension`, `cv:observable`, `cv:instrument`, `cv:testability`
-  (`cv:TestableNow`, `cv:TestableUnderAssumption`, `cv:NotYetTestable`),
-  `cv:testabilityReason`, `cv:assumption`, `cv:margin`, `cv:floor`.
 - **Receipts**: `cv:sourceRepository`, `cv:sourceCommit`, `cv:contentHash`,
   `cv:hashMethod`, `cv:codeVersion`, `cv:rulesVersion`, `cv:mapVersion`, `cv:ledgerHash`,
   `cv:exportedWith`, and for reviewed statements `cv:reviewedBy` (an ORCID iD) and
@@ -173,16 +163,5 @@ the **same** claim IRI, written in full; links to the claim stay valid. See `PIL
   the full card set is covered by the ledger's `ledger.hash` (given as `cv:ledgerHash`).
 - `json-sha256-v0`: SHA-256 over `json.dumps(record, sort_keys=True, default=str)`, the same
   formula as `card-sha256-v0`, for records copied from a receipt file that stores no hash of
-  its own (the cross-theory demo's claim cards and disagreements). The receipt file itself is
-  covered by its SHA-256 in the source repository's manifest.
-
-## Theory claims
-
-Claims of scientific theories (for example IIT and GNWT in the consciousness-science
-demo) state a commitment, not a measured quantity. A theory claim (`cv:TheoryClaim`) gives
-the theory, a claim statement, the **dimension** of the commitment and the **position** it
-takes there (all IRIs; v1 misnamed the dimension a "quantity axis"), and the source
-locations it rests on (`cv:restsOn`, each with `dct:source` and `cv:pageLocator`). Every
-theory claim states `cv:statementForm cv:ReviewedParaphrase`: the statement is a paraphrase
-drafted by a large language model and reviewed by a person (named by `cv:reviewedBy` in the
-provenance), **not a quotation**.
+  its own. The receipt file itself is covered by its SHA-256 in the source repository's
+  manifest.
