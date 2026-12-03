@@ -560,6 +560,10 @@ nanopub library requires) and is described in
 [docs/NANOPUB.md](https://github.com/Anuja-Khatri/consilience-core/blob/v0.3.0/docs/NANOPUB.md)
 and [PILOT.md](https://github.com/Anuja-Khatri/consilience-core/blob/v0.3.0/PILOT.md).
 
+The explanation of the cross-theory vocabulary (how the theory, dimension, position and
+observable terms were chosen) is withheld; the terms and the published records themselves
+remain. See [METHOD_ACCESS.md](https://github.com/Anuja-Khatri/consilience-core/blob/main/METHOD_ACCESS.md).
+
 ## Develop
 
 ```
