@@ -1,55 +1,66 @@
 # Method access
 
-`consilience` is a public, runnable tool. The measurement **compare**, table **pooling**,
-data **check** and scorer **stress** commands — their rules, packs, examples and receipts —
-stay fully public and runnable from this repository; nothing about them is withheld. You can
-`pip install consilience` and reproduce every result with `consilience verify`.
+`consilience` reports published records and pilot results. Under The Consilience's
+protect-first policy (3 December 2026, ruling R3), the method and code that
+produce those records are withheld from this repository. They are available to
+reviewers and collaborators on request.
 
-What this phase-1 pass withholds is narrower: the **explanation of the cross-theory
-vocabulary** — how the theories, their dimensions of commitment, the positions they take and
-the observables that bear on them were named and mapped to external vocabularies.
+This supersedes the earlier phase-1 note on this page: the measurement tool is no
+longer kept fully runnable from source here. An earlier version of the
+`consilience` package was released on PyPI under its then-current licence; that
+release is unchanged. No new release is published under this policy.
 
-## What is withheld from this repository (phase 1)
+## What is withheld
 
-- the cross-theory vocabulary section and the "## Theory claims" section of
-  [`docs/VOCABULARY.md`](docs/VOCABULARY.md): the choices behind the theory, dimension,
-  position and observable terms used by the cross-theory records.
+- the engine and command code (`src/consilience/`: compare, check, verify, the
+  table and unit handling, the stress harness and its checks, the rule loader,
+  the nanopublication exporter, the vocabulary builder and the string-to-IRI
+  mapping, the agent, the API and the CLI, with the bundled packs, maps and
+  rule-file examples);
+- the rule-file format and the command and export how-to documents
+  (`docs/RULES.md`, `docs/compare-table.md`, `docs/stress.md`, `docs/packs/`,
+  `docs/NANOPUB.md`);
+- the record templates and the review and agent configuration
+  (`templates/`, `config/`);
+- the record-building, candidate-building, vocabulary-writing and publishing
+  scripts (`scripts/`), the agent-plugin integration (`integrations/`), the
+  examples and the tests;
+- the prepared-but-unpublished candidate records (`candidates/`), which carry the
+  claim-card schema and the cross-theory axes, forks and decidability tags;
+- the bioactivity study's raw data and working cache (`studies/`).
 
 ## What stays public here
 
-- the full measurement tool: `compare`, `compare-table`, `check`, `stress`, their rule-file
-  format, the bundled packs, the examples and every receipt (`consilience verify` re-runs them);
-- the vocabulary **terms** themselves (`vocab/cv.ttl`), so published nanopublication records
-  resolve; and the published records in `live/` and `pilot/` (already on the nanopublication
-  network);
-- the measurement vocabulary choices (units, conditions, quantity axes, techniques, chemicals)
-  in `docs/VOCABULARY.md`;
-- the provenance, changelog, licences and the pilot write-up.
-
-> Note (phase 2): a further pass, taken together with the vocabulary builder it is generated
-> from (`src/consilience/export/vocab.py`) and the rule internals, will reduce the remaining
-> cross-theory material so the generated vocabulary file and its generator stay consistent and
-> the published records are not broken. The vocabulary builder, `docs/RULES.md`,
-> `config/review.json` and the record `templates/` are left in place for now because they
-> build and attribute records that are already live; see the IP-protection plan's decision D2.
+- the published nanopublication records and their manifests (`live/`, `pilot/`,
+  and the v1 archive in `archive/`), and the agent introduction
+  (`agent/introduction.trig`);
+- the vocabulary terms the published records resolve against (`vocab/cv.ttl`),
+  with the grading and equivocation comments reduced to match the served
+  vocabulary;
+- the measurement vocabulary choices (`docs/VOCABULARY.md`), the pilot write-up
+  (`PILOT.md`), the provenance, the changelog, the release notes and the
+  licences.
 
 ## Commitment hash
 
-The removed bundle for this phase-1 pass is committed to:
+The removed bundle for this pass (ruling R3) is committed to:
 
 ```
-sha256 = 35147ea0846a6ecf58cb5aa159ba17a53a6ee1ee90ae45f03369dd301c07f9f6
+sha256 = 33457a035250cb18bf0a638ae4b99b11ed90344183eaa017bfa31852f38a8781
 ```
 
-This phase-1 pass removed cross-theory prose from within `docs/VOCABULARY.md` rather than whole
-files, so the committed artifact is the original `docs/VOCABULARY.md` (before the cross-theory
-sections were removed): anyone with the original can confirm its sha256 and diff it against this
-published version to see exactly what was held back. The hash is SHA-256 over the sorted
-`path␠␠sha256(file)` list, in the same form used across the other phase-1 repositories. Per-file
-hashes are held privately in `consilience-docs/docs/ip-protection/REMOVED_MANIFEST.md`.
+An earlier phase-1 pass removed the cross-theory prose from within
+`docs/VOCABULARY.md`; that bundle is committed to
+`sha256 = 35147ea0846a6ecf58cb5aa159ba17a53a6ee1ee90ae45f03369dd301c07f9f6`.
+
+Each hash is SHA-256 over the sorted `path␠␠sha256(file)` list of the removed
+files (two spaces between path and hash), the same form used across the other
+Consilience repositories. The per-file lists are held privately in
+`consilience-docs/docs/ip-protection/REMOVED_MANIFEST.md`. Anyone holding the
+originals can recompute them and confirm exactly what was withheld.
 
 ## Contact
 
-Anuja Khatri — anuja@theconsilience.io
+Anuja Khatri, anuja@theconsilience.io
 
 Method details are available to reviewers and collaborators on request.

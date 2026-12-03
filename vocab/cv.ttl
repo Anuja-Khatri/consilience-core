@@ -157,7 +157,7 @@ cv:GlobalWorkspaceConnectivityRequired a owl:NamedIndividual,
 
 cv:GradedCorrespondence a owl:Class ;
     rdfs:label "graded correspondence"@en ;
-    rdfs:comment "Two claims judged to correspond at a grade on a four-rung ladder (rung 1 strongest, 4 weakest), with a ceiling stating what the grade does not license."@en ;
+    rdfs:comment "Two claims judged to correspond at a stated grade, with a ceiling stating what the grade does not license."@en ;
     rdfs:isDefinedBy <https://theconsilience.io/ns/cv> .
 
 cv:GradualBuildup a owl:NamedIndividual,
@@ -576,7 +576,7 @@ cv:draftedBy a rdf:Property ;
 
 cv:equivocation a rdf:Property ;
     rdfs:label "has the equivocation-check result"@en ;
-    rdfs:comment "Whether the correspondence survives removing the vocabulary the two claims share."@en ;
+    rdfs:comment "The result of the equivocation check."@en ;
     rdfs:isDefinedBy <https://theconsilience.io/ns/cv> .
 
 cv:exportedWith a rdf:Property ;
@@ -591,7 +591,7 @@ cv:floor a rdf:Property ;
 
 cv:grade a rdf:Property ;
     rdfs:label "has the grade"@en ;
-    rdfs:comment "Rung 1 (strongest) to 4 (weakest)."@en ;
+    rdfs:comment "The grade assigned to a correspondence."@en ;
     rdfs:isDefinedBy <https://theconsilience.io/ns/cv> .
 
 cv:gradeCeiling a rdf:Property ;
