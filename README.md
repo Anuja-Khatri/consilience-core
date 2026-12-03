@@ -27,7 +27,7 @@ citable records.
 - **Where it has been used:** it is the engine under
   [consilience-benchmarks](https://github.com/Anuja-Khatri/consilience-benchmarks)
   (scorers from Google DeepMind's AlphaEvolve repositories and open versions of it)
-  and [consilience-judges](https://github.com/Anuja-Khatri/consilience-judges)
+  and [consilience-judge-check](https://github.com/Anuja-Khatri/consilience-judge-check)
   (Perplexity's DRACO benchmark).
 
 Part of [The Consilience](https://theconsilience.io), a verification layer for
