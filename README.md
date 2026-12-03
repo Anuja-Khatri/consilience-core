@@ -1,6 +1,6 @@
 # consilience
 
-A verification layer for measurements and their records: it compares numbers from
+An engine for measurements and their records: it compares numbers from
 different labs, papers and runs with their units and conditions, checks tables of
 data against written limits, and publishes the results it has produced as signed,
 citable records.
@@ -18,7 +18,7 @@ citable records.
   measurement conditions are taken into account; checks which rows of a data table
   break written limits; pools records that may be combined and names why the others
   may not; and stress-checks scoring code before an optimiser is run against it.
-  Every verdict is deterministic and calls no language model, and every result
+  Every verdict is produced by fixed code and calls no language model, and every result
   carries a receipt that reproduces it.
 - **Why it matters:** numbers from different labs, papers and runs get compared by
   hand, and units or conditions get lost on the way. A checker that guesses is worse
@@ -30,8 +30,8 @@ citable records.
   and [consilience-judge-check](https://github.com/Anuja-Khatri/consilience-judge-check)
   (Perplexity's DRACO benchmark).
 
-Part of [The Consilience](https://theconsilience.io), a verification layer for
-AI-for-science. All public repos: [github.com/Anuja-Khatri](https://github.com/Anuja-Khatri).
+Part of [The Consilience](https://theconsilience.io), an independent research program on
+cross-field scientific discovery. All public repos: [github.com/Anuja-Khatri](https://github.com/Anuja-Khatri).
 
 ## Published records
 

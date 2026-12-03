@@ -12,21 +12,12 @@ release is unchanged. No new release is published under this policy.
 
 ## What is withheld
 
-- the engine and command code (`src/consilience/`: compare, check, verify, the
-  table and unit handling, the stress harness and its checks, the rule loader,
-  the nanopublication exporter, the vocabulary builder and the string-to-IRI
-  mapping, the agent, the API and the CLI, with the bundled packs, maps and
-  rule-file examples);
-- the rule-file format and the command and export how-to documents
-  (`docs/RULES.md`, `docs/compare-table.md`, `docs/stress.md`, `docs/packs/`,
-  `docs/NANOPUB.md`);
-- the record templates and the review and agent configuration
-  (`templates/`, `config/`);
-- the record-building, candidate-building, vocabulary-writing and publishing
-  scripts (`scripts/`), the agent-plugin integration (`integrations/`), the
-  examples and the tests;
-- the prepared-but-unpublished candidate records (`candidates/`), which carry the
-  claim-card schema and the cross-theory axes, forks and decidability tags;
+- the engine and command code (`src/consilience/`), with its bundled packs, maps and examples;
+- the comparison and export how-to documents and the record templates and configuration
+  (`docs/`, `templates/`, `config/`);
+- the record-building, candidate-building and publishing scripts (`scripts/`), the
+  agent-plugin integration (`integrations/`), the examples and the tests;
+- the prepared-but-unpublished candidate records (`candidates/`);
 - the bioactivity study's raw data and working cache (`studies/`).
 
 ## What stays public here
@@ -34,9 +25,7 @@ release is unchanged. No new release is published under this policy.
 - the published nanopublication records and their manifests (`live/`, `pilot/`,
   and the v1 archive in `archive/`), and the agent introduction
   (`agent/introduction.trig`);
-- the vocabulary terms the published records resolve against (`vocab/cv.ttl`),
-  with the grading and equivocation comments reduced to match the served
-  vocabulary;
+- the vocabulary terms the published records resolve against (`vocab/cv.ttl`);
 - the measurement vocabulary choices (`docs/VOCABULARY.md`), the pilot write-up
   (`PILOT.md`), the provenance, the changelog, the release notes and the
   licences.
