@@ -1,5 +1,5 @@
 # Consilience verdict vocabulary (cv). CC BY 4.0.
-# Generated from src/consilience/export/vocab.py by scripts/write_vocab.py; do not edit.
+# Generated file; do not edit by hand. The generator is part of the withheld method (see METHOD_ACCESS.md).
 @prefix cv: <https://theconsilience.io/ns/cv#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .

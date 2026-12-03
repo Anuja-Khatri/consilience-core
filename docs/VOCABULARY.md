@@ -5,9 +5,9 @@ nanopublication is an **IRI**, not a string, so the same condition or axis can b
 across records. Strings remain only where the value is text: identifiers, source sentences,
 claim statements, page locators, rule ids and reasons.
 
-The closed table from the source records' strings to IRIs is
-[`src/consilience/export/mapping.py`](../src/consilience/export/mapping.py). A string with
-no IRI there is refused, never guessed.
+The mapping from the source records' strings to IRIs is a closed, controlled set: a
+string with no entry is refused, never guessed. The mapping itself is part of the
+withheld method (see [`METHOD_ACCESS.md`](../METHOD_ACCESS.md)).
 
 ## Reused vocabularies
 
@@ -114,10 +114,10 @@ Terms that nothing existing fits are minted under
     https://theconsilience.io/ns/cv#      (prefix cv)
 
 That domain belongs to the project owner. Every term has an English label and comment, and
-SKOS mappings where possible. The single source is the `TERMS` table in
-[`src/consilience/export/vocab.py`](../src/consilience/export/vocab.py);
-[`vocab/cv.ttl`](../vocab/cv.ttl) is written from it by `scripts/write_vocab.py`, and a test
-checks they agree. The terms are served at that address: https://theconsilience.io/ns/cv
+SKOS mappings where possible. The published Turtle file [`vocab/cv.ttl`](../vocab/cv.ttl) is
+generated from a single controlled source (withheld; see
+[`METHOD_ACCESS.md`](../METHOD_ACCESS.md)), and a test checks the two agree. The terms are
+served at that address: https://theconsilience.io/ns/cv
 is a readable page with one anchor per term (for example `#claimA`), and the Turtle file is at
 https://theconsilience.io/ns/cv.ttl.
 
